@@ -1,0 +1,19 @@
+{
+	"name": "pilot_n5",
+	"selection": {
+		"type": "single",
+		"n": 5,
+		"l": 2,
+		"m": 2
+	},
+	"basis": ["real"],
+	"representations": ["single"],
+	"overrides": {
+		"scientific": {
+			"percent": 0.01,
+			"space": {
+				"num_div": 250
+			}
+		}
+	}
+}

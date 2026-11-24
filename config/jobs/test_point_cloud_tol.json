@@ -1,0 +1,23 @@
+{
+	"name": "test_point_cloud_tol",
+	"selection": {
+		"type": "range",
+		"n_min": 2,
+		"n_max": 2
+	},
+	"basis": ["real"],
+	"representations": ["point_cloud"],
+	"overrides": {
+		"scientific": {
+			"percent": 0.01,
+			"space": {
+				"num_div": 500
+			},
+			"representation_params": {
+				"point_cloud": {
+					"tolerancia": 0.00005
+				}
+			}
+		}
+	}
+}

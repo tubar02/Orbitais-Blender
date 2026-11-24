@@ -70,6 +70,7 @@ def execute_unity(run_dir: Path) -> list[Path]:
 
 	command = [
 		str(unity_exe),
+		"-force-d3d11",
 		"-projectPath", str(project_dir),
 		"-executeMethod",
 		"OrbitalRecordingRunner.StartRunFromCommandLine",
